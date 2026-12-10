@@ -1,0 +1,12 @@
+START HERE
+1. Install Node.js 20 LTS.
+2. Create a Supabase project.
+3. Run database/schema.sql in Supabase SQL Editor.
+4. Create a private Storage bucket named trustvault-private.
+5. Copy backend/.env.example to backend/.env and frontend/.env.example to frontend/.env; fill values.
+6. Open terminal at this folder: npm install
+7. Run: npm run install:all
+8. Run: npm run dev
+9. Visit http://localhost:5173
+10. Register two users and test G1-G5 from THREATS.md.
+Do not share your service-role key or commit .env files.

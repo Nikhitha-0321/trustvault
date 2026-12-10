@@ -1,0 +1,2 @@
+const API=import.meta.env.VITE_API_URL||'http://localhost:4000';
+export async function request(path,token,options={}){const headers={...(options.body instanceof FormData?{}:{'Content-Type':'application/json'}),Authorization:`Bearer ${token}`,...options.headers};const r=await fetch(`${API}${path}`,{...options,headers});if(!r.ok){const e=await r.json().catch(()=>({}));throw new Error(e.error||`Request failed (${r.status})`);}const type=r.headers.get('content-type')||'';return type.includes('application/json')?r.json():r.blob();}
