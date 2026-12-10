@@ -6,4 +6,7 @@
 4. Update CORS origin to the deployed frontend URL. Enable HTTPS. Never expose the service-role key.
 5. Test with two independent accounts and collect G1–G5 evidence. Only then publish the repository and submit both public URLs.
 
-Provider-specific button names change; follow the current provider documentation. This repository has not been deployed by its author.
+Provider-specific button names change; follow the current provider documentation. 
+Deployed by me:
+Frontend: https://trustvault-1-d8lb.onrender.com
+Backend: https://trustvault-backend-new.onrender.com
